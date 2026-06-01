@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="C1-Context-MVP" id="c4-ctx">
+    <mxGraphModel dx="2422" dy="1118" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;" value="C4 Context&amp;nbsp; — целевое состояние MVP «Медикаменте»" vertex="1">
+          <mxGeometry height="30" width="800" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" value="Пациент&#xa;[Person]&#xa;Web-портал; Mobile — финал" vertex="1">
+          <mxGeometry height="130" width="120" x="40" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="reception" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" value="Сотрудник ресепшена&#xa;[Person]" vertex="1">
+          <mxGeometry height="130" width="120" x="1120" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" value="Мед. специалист&#xa;[Person]" vertex="1">
+          <mxGeometry height="130" width="120" x="40" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="cashier" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" value="Кассир&#xa;[Person]" vertex="1">
+          <mxGeometry height="130" width="120" x="1120" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="buh" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" value="Бухгалтер&#xa;[Person]" vertex="1">
+          <mxGeometry height="130" width="120" x="1120" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="warehouse" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" value="Сотрудник склада&#xa;[Person]" vertex="1">
+          <mxGeometry height="130" width="120" x="1140" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;arcSize=4;fillColor=none;strokeColor=#444444;fontColor=#333333;verticalAlign=top;fontStyle=1;fontSize=14;" value="Платформа Медикаменте" vertex="1">
+          <mxGeometry height="980" width="680" x="300" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="portal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Patient Portal (Web)&#xa;[Система]&#xa;Запись, напоминания. Mobile — финал" vertex="1">
+          <mxGeometry height="80" width="250" x="340" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="recportal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Reception Portal&#xa;[Система]&#xa;Записи и расписание" vertex="1">
+          <mxGeometry height="80" width="250" x="650" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="CRM&#xa;[Система]&#xa;Единое управление данными клиентов" vertex="1">
+          <mxGeometry height="80" width="250" x="340" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="paygw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Платёжный шлюз&#xa;[Система]&#xa;Оплата, токенизация, единый учёт" vertex="1">
+          <mxGeometry height="80" width="250" x="650" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="notify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Notification Service&#xa;[Система]&#xa;Напоминания за день (MVP)" vertex="1">
+          <mxGeometry height="80" width="250" x="340" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="warehouse_sys" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Складская подсистема&#xa;[Система]&#xa;Учёт ТМЦ; миграция с 1С:Торговля" vertex="1">
+          <mxGeometry height="80" width="250" x="650" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="labint" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Интеграция с лабораторией&#xa;[Система]&#xa;API-контракты, изоляция данных" vertex="1">
+          <mxGeometry height="80" width="250" x="350" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="govern" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;fontColor=#ffffff;arcSize=8;" value="Security &amp; Data Governance&#xa;[Подсистема]&#xa;IAM, аудит, согласия, классификация, обезличивание&#xa;→ детали на стр. «C2 PbD-врезка»" vertex="1">
+          <mxGeometry height="110" width="250" x="650" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;arcSize=8;" value="Data Lake / Analytics Layer&#xa;[Система]&#xa;Обезличивание; движок классификации — Task6" vertex="1">
+          <mxGeometry height="90" width="320" x="620" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#6B6B6B;fontColor=#ffffff;arcSize=8;" value="Лаборатория&#xa;[Внешняя система]&#xa;API: контракт скрывает чужие данные" vertex="1">
+          <mxGeometry height="90" width="240" x="350" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="fns" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#6B6B6B;fontColor=#ffffff;arcSize=8;" value="ФНС&#xa;[Внешняя система]" vertex="1">
+          <mxGeometry height="80" width="240" x="1070" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="notify_ext" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#6B6B6B;fontColor=#ffffff;arcSize=8;" value="Шлюз уведомлений&#xa;[Внешняя система]&#xa;провайдер SMS / эл. почты" vertex="1">
+          <mxGeometry height="80" width="240" x="40" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="regulator" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#6B6B6B;fontColor=#ffffff;arcSize=8;" value="Контролирующие органы&#xa;[Внешняя система]&#xa;ФСТЭК, Роскомнадзор — требования" vertex="1">
+          <mxGeometry height="90" width="240" x="1070" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="patient" style="endArrow=block;html=1;fontSize=10;" target="portal" value="Запись, согласие на ПДн (HTTPS/TLS)">
+          <mxGeometry relative="1" x="-0.0188" y="41" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="reception" style="endArrow=block;html=1;fontSize=10;" target="recportal" value="Управляет расписанием (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="doctor" style="endArrow=block;html=1;fontSize=10;" target="crm" value="Ведёт медкарту (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="cashier" style="endArrow=block;html=1;fontSize=10;" target="paygw" value="Принимает оплату (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4b" edge="1" parent="1" source="buh" style="endArrow=block;html=1;fontSize=10;" target="paygw" value="Учёт, отчётность (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c" edge="1" parent="1" source="warehouse" style="endArrow=block;html=1;fontSize=10;" target="warehouse_sys" value="Учёт ТМЦ (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="portal" style="endArrow=block;html=1;fontSize=10;" target="recportal" value="Видимая запись">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5b" edge="1" parent="1" source="portal" style="endArrow=block;html=1;fontSize=10;" target="notify" value="Запрос напоминания">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="labint" style="endArrow=block;html=1;fontSize=10;startArrow=block;" target="lab" value="Направления / результаты (REST/gRPC поверх TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="paygw" style="endArrow=block;html=1;fontSize=10;" target="fns" value="Фискальные данные (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7b" edge="1" parent="1" source="notify" style="endArrow=block;html=1;fontSize=10;" target="notify_ext" value="Отправка напоминаний (SMTP/SMS поверх TLS)">
+          <mxGeometry relative="1" x="0.3418" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="465" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="crm" style="endArrow=block;html=1;fontSize=10;" target="govern" value="Доступ под контролем IAM/ABAC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="govern" style="endArrow=block;html=1;fontSize=10;" target="analytics" value="Обезличивание перед загрузкой">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" edge="1" parent="1" source="regulator" style="endArrow=block;html=1;fontSize=10;dashed=1;" target="govern" value="Требования 152-ФЗ / ФСТЭК (контекст)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="C2-PbD-врезка" id="c4-pbd">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ptitle" value="Контейнерная врезка — Security &amp; Data Governance (PbD-блоки)" style="text;html=1;fontSize=18;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pnote" value="Это контейнеры внутри «Платформы Медикаменте», а не системы Context-уровня. Data Classification Engine = аналитический движок Task6." style="text;html=1;fontSize=11;align=left;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="950" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="puser" value="Сотрудник / Пациент&#xa;[Person]" style="shape=mxgraph.c4.person2;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#ffffff;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="130" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pboundary" value="Платформа Медикаменте" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;arcSize=4;fillColor=none;strokeColor=#444444;fontColor=#333333;verticalAlign=top;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="280" y="100" width="960" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="iam" value="IAM / RBAC+ABAC&#xa;[Container: Java]&#xa;Доступ по роли + атрибутам (тег, контекст)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;fontColor=#ffffff;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="320" y="160" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="consent" value="Consent Management&#xa;[Container: Java, PostgreSQL]&#xa;Согласие пациента и его отзыв" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;fontColor=#ffffff;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="640" y="160" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="Audit Log Service&#xa;[Container: Java, Elastic]&#xa;Аудит всех операций с данными" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;fontColor=#ffffff;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="960" y="160" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="classif" value="Data Classification Engine&#xa;[Container: Java, Elastic NLP, ML]&#xa;Классификация и тегирование (Task6)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;fontColor=#ffffff;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="320" y="330" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="anon" value="Anonymization / Pseudonymization&#xa;[Container: Java]&#xa;Обезличивание для аналитики" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;fontColor=#ffffff;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="640" y="330" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lake" value="Data Lake&#xa;[ClickHouse / объектное хранилище]&#xa;слои по уровням доступа (Task6)" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#ffffff;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="640" y="500" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pr1" value="Аутент./авториз. (OIDC)" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="puser" target="iam">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr2" value="Политики по тегам" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="iam" target="classif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr3" value="Маршрутизация по классу" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="classif" target="anon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr4" value="Обезличенные данные" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="anon" target="lake">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr5" value="Статус согласия → обработка" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="consent" target="classif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr6" value="События доступа" style="endArrow=block;html=1;fontSize=10;dashed=1;" edge="1" parent="1" source="iam" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr7" value="События классификации" style="endArrow=block;html=1;fontSize=10;dashed=1;" edge="1" parent="1" source="classif" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

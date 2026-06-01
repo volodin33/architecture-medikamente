@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Исикава-миграция" id="ishikawa">
+    <mxGraphModel dx="2849" dy="1315" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="spine" edge="1" parent="1" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#333333;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="450" as="sourcePoint" />
+            <mxPoint x="1340" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="head" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#B85450;strokeColor=#843635;fontColor=#ffffff;fontStyle=1;fontSize=13;" value="Узкие места&#xa;при миграции&#xa;«Медикаменте»" vertex="1">
+          <mxGeometry height="160" width="220" x="1340" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_infra" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="40" width="160" x="200" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bone_infra" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#6C8EBF;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="120" as="sourcePoint" />
+            <mxPoint x="430" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_soft" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;" value="Программное обеспечение" vertex="1">
+          <mxGeometry height="40" width="180" x="560" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bone_soft" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#6C8EBF;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="120" as="sourcePoint" />
+            <mxPoint x="800" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_integ" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;" value="Интеграция" vertex="1">
+          <mxGeometry height="40" width="160" x="960" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bone_integ" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#6C8EBF;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1040" y="120" as="sourcePoint" />
+            <mxPoint x="1190" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontStyle=1;" value="Данные" vertex="1">
+          <mxGeometry height="40" width="160" x="200" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="bone_data" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#82B366;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="780" as="sourcePoint" />
+            <mxPoint x="430" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_staff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontStyle=1;" value="Персонал" vertex="1">
+          <mxGeometry height="40" width="180" x="560" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="bone_staff" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#82B366;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="780" as="sourcePoint" />
+            <mxPoint x="800" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontStyle=1;" value="Процессы" vertex="1">
+          <mxGeometry height="40" width="160" x="960" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="bone_proc" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#82B366;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1040" y="780" as="sourcePoint" />
+            <mxPoint x="1190" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_infra1" parent="1" style="text;html=1;fontSize=10;align=left;" value="Единственный физ. сервер — SPOF (P-09)" vertex="1">
+          <mxGeometry height="20" width="230" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c_infra2" parent="1" style="text;html=1;fontSize=10;align=left;" value="Отсутствие резервирования" vertex="1">
+          <mxGeometry height="20" width="230" x="210" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="c_infra3" parent="1" style="text;html=1;fontSize=10;align=left;" value="Сеть не рассчитана на микросервисный трафик" vertex="1">
+          <mxGeometry height="20" width="260" x="240" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c_infra4" parent="1" style="text;html=1;fontSize=10;align=left;" value="Отсутствие тестового стенда" vertex="1">
+          <mxGeometry height="20" width="230" x="270" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="c_soft1" parent="1" style="text;html=1;fontSize=10;align=left;" value="Файловый режим 1С — нет API" vertex="1">
+          <mxGeometry height="20" width="230" x="560" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c_soft2" parent="1" style="text;html=1;fontSize=10;align=left;" value="Excel-форматы — неструктурированы (P-03)" vertex="1">
+          <mxGeometry height="20" width="250" x="590" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="c_soft3" parent="1" style="text;html=1;fontSize=10;align=left;" value="Зависимость от Windows Server (AD/LDAP)" vertex="1">
+          <mxGeometry height="20" width="250" x="620" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c_soft4" parent="1" style="text;html=1;fontSize=10;align=left;" value="Устаревшие ОС и версии ПО" vertex="1">
+          <mxGeometry height="20" width="230" x="650" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="c_int1" parent="1" style="text;html=1;fontSize=10;align=left;" value="ККМ через OLE — нет стандартного API (P-04)" vertex="1">
+          <mxGeometry height="20" width="260" x="950" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c_int2" parent="1" style="text;html=1;fontSize=10;align=left;" value="Нет документации на форматы Excel" vertex="1">
+          <mxGeometry height="20" width="240" x="980" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="c_int3" parent="1" style="text;html=1;fontSize=10;align=left;" value="Зависимость от Exchange Mail Server" vertex="1">
+          <mxGeometry height="20" width="240" x="1010" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c_int4" parent="1" style="text;html=1;fontSize=10;align=left;" value="Отсутствие событийной архитектуры" vertex="1">
+          <mxGeometry height="20" width="240" x="1040" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="c_data1" parent="1" style="text;html=1;fontSize=10;align=left;" value="Нет единой модели данных" vertex="1">
+          <mxGeometry height="20" width="230" x="330" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="c_data2" parent="1" style="text;html=1;fontSize=10;align=left;" value="Дублирование — двойной учёт (P-06)" vertex="1">
+          <mxGeometry height="20" width="240" x="270" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="c_data3" parent="1" style="text;html=1;fontSize=10;align=left;" value="Нет прослеживания происхождения данных" vertex="1">
+          <mxGeometry height="20" width="230" x="230" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="c_data4" parent="1" style="text;html=1;fontSize=10;align=left;" value="Конф. данные без классификации (P-07)" vertex="1">
+          <mxGeometry height="20" width="250" x="190" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="c_staff1" parent="1" style="text;html=1;fontSize=10;align=left;" value="Сопротивление изменениям (привычка к Excel)" vertex="1">
+          <mxGeometry height="20" width="270" x="640" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="c_staff2" parent="1" style="text;html=1;fontSize=10;align=left;" value="Нехватка DevOps / облачных компетенций" vertex="1">
+          <mxGeometry height="20" width="250" x="610" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="c_staff3" parent="1" style="text;html=1;fontSize=10;align=left;" value="3 человека в IT — зависимость от одного специалиста" vertex="1">
+          <mxGeometry height="20" width="250" x="580" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="c_staff4" parent="1" style="text;html=1;fontSize=10;align=left;" value="Отсутствие документации процессов" vertex="1">
+          <mxGeometry height="20" width="250" x="570" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="c_proc1" parent="1" style="text;html=1;fontSize=10;align=left;" value="Отсутствие CI/CD" vertex="1">
+          <mxGeometry height="20" width="230" x="1110" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="c_proc2" parent="1" style="text;html=1;fontSize=10;align=left;" value="Нет тестовой среды" vertex="1">
+          <mxGeometry height="20" width="230" x="1070" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="c_proc3" parent="1" style="text;html=1;fontSize=10;align=left;" value="Ручные процессы без SLA" vertex="1">
+          <mxGeometry height="20" width="230" x="1010" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="c_proc4" parent="1" style="text;html=1;fontSize=10;align=left;" value="Отсутствие процедур отката" vertex="1">
+          <mxGeometry height="20" width="230" x="950" y="730" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

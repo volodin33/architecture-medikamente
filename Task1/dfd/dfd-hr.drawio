@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DFD-Кадры" id="dfd-hr">
+    <mxGraphModel dx="1670" dy="766" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;align=left;" value="Кадровый учёт и начисление зарплат" vertex="1">
+          <mxGeometry height="30" width="310" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="employee" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;whiteSpace=wrap;" value="Сотрудник" vertex="1">
+          <mxGeometry height="110" width="110" x="80" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="bookkeeper" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;whiteSpace=wrap;" value="Бухгалтер" vertex="1">
+          <mxGeometry height="110" width="110" x="250" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#ffffff;" value="5. Кадровый учёт&#xa;и зарплаты" vertex="1">
+          <mxGeometry height="100" width="160" x="370" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="buh" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="1С:Бухгалтерия" vertex="1">
+          <mxGeometry height="80" width="180" x="750" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="payfiles" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Файлы расчётов&#xa;зарплат (Excel)" vertex="1">
+          <mxGeometry height="80" width="180" x="750" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tax" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;" value="ФНС&#xa;[внешняя система]" vertex="1">
+          <mxGeometry height="70" width="180" x="750" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="employee" style="endArrow=block;html=1;fontSize=10;" target="proc" value="кадровые данные (SENSITIVE+PII)">
+          <mxGeometry relative="1" x="0.0435" y="15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="280" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="buh" value="начисление зарплаты (SENSITIVE)">
+          <mxGeometry relative="1" x="0.0145" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="450" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="payfiles" value="ведомости, расчёты (SENSITIVE)">
+          <mxGeometry relative="1" x="0.0448" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="450" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="bookkeeper" style="endArrow=block;html=1;fontSize=10;exitX=0.984;exitY=0.67;exitDx=0;exitDy=0;exitPerimeter=0;" target="buh" value="расчёт, проводки (SENSITIVE)">
+          <mxGeometry relative="1" x="-0.0179" y="8" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="700" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="buh" style="endArrow=block;html=1;fontSize=10;" target="tax" value="налоговая отчётность (SENSITIVE)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

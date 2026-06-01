@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DFD-Анализы" id="dfd-lab">
+    <mxGraphModel dx="1384" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;align=left;" value="Обработка анализов (лаборатория)" vertex="1">
+          <mxGeometry height="30" width="300" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;whiteSpace=wrap;" value="Медицинский&#xa;специалист" vertex="1">
+          <mxGeometry height="120" width="120" x="70" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;" value="Лаборатория&#xa;[внешняя система]" vertex="1">
+          <mxGeometry height="80" width="180" x="780" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#ffffff;" value="4. Обработка&#xa;анализов" vertex="1">
+          <mxGeometry height="100" width="160" x="400" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="labreg" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Laboratory Registry&#xa;RegistryByDate.xlsx" vertex="1">
+          <mxGeometry height="80" width="180" x="780" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="medcard" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Медкарта пациента" vertex="1">
+          <mxGeometry height="70" width="180" x="390" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="doctor" style="endArrow=block;html=1;fontSize=10;" target="proc" value="направление на анализ (MEDICAL+PII)">
+          <mxGeometry relative="1" x="0.0476" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="lab" value="образец + ФИО (MEDICAL+PII)">
+          <mxGeometry relative="1" x="0.15" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="480" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="lab" style="endArrow=block;html=1;fontSize=10;" target="labreg" value="результаты (MEDICAL+PII)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="labreg" style="endArrow=block;html=1;fontSize=10;" target="proc" value="реестр за день (MEDICAL)">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="medcard" value="результат в карту (MEDICAL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
