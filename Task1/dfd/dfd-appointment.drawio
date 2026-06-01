@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DFD-Приём" id="dfd-app">
+    <mxGraphModel dx="1384" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;align=left;" value="Проведение приёма у специалиста" vertex="1">
+          <mxGeometry height="30" width="700" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;whiteSpace=wrap;" value="Медицинский&#xa;специалист" vertex="1">
+          <mxGeometry height="120" width="120" x="780" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;whiteSpace=wrap;" value="Пациент" vertex="1">
+          <mxGeometry height="120" width="120" x="100" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#ffffff;" value="2. Приём&#xa;у специалиста" vertex="1">
+          <mxGeometry height="100" width="160" x="390" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="journal" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Journal-Doctor-FIO.xlsx" vertex="1">
+          <mxGeometry height="70" width="180" x="380" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="medcard" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Медкарта пациента&#xa;JPG/PDF/Excel" vertex="1">
+          <mxGeometry height="80" width="180" x="750" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="labreg" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Laboratory Registry&#xa;реестры анализов" vertex="1">
+          <mxGeometry height="80" width="180" x="750" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="patient" style="endArrow=block;html=1;fontSize=10;" target="proc" value="жалобы, анамнез (MEDICAL+PII)">
+          <mxGeometry relative="1" x="-0.0048" y="15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="doctor" style="endArrow=block;html=1;fontSize=10;" target="journal" value="просмотр/ред. журнала (PII)">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="journal" style="endArrow=block;html=1;fontSize=10;" target="proc" value="данные записи (PII)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="medcard" value="диагноз, назначения (MEDICAL)">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="labreg" style="endArrow=block;html=1;fontSize=10;" target="proc" value="результаты анализов (MEDICAL)">
+          <mxGeometry relative="1" x="-0.0588" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="470" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="doctor" style="endArrow=block;html=1;fontSize=10;" target="medcard" value="ведёт медкарту (MEDICAL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

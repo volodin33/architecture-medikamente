@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DFD-Регистрация" id="dfd-reg">
+    <mxGraphModel dx="1153" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;" value="Регистрация пациента на ресепшене" vertex="1">
+          <mxGeometry height="30" width="300" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;whiteSpace=wrap;" value="Пациент&#xa;[внешняя сущность]" vertex="1">
+          <mxGeometry height="120" width="120" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#ffffff;" value="1. Регистрация&#xa;пациента" vertex="1">
+          <mxGeometry height="100" width="160" x="360" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="patients" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Patients.xlsx&#xa;[файл-сервер]" vertex="1">
+          <mxGeometry height="80" width="180" x="730" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="journal" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Journal-Doctor-FIO.xlsx&#xa;[файл-сервер]" vertex="1">
+          <mxGeometry height="80" width="180" x="730" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="folder" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" value="Папка пациента&#xa;JPG/PDF/Excel" vertex="1">
+          <mxGeometry height="80" width="180" x="730" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="patient" style="endArrow=block;html=1;fontSize=10;" target="proc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1l" parent="1" style="text;html=1;fontSize=10;" value="ФИО, ДР, телефон, e-mail (PII)" vertex="1">
+          <mxGeometry height="30" width="200" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="patients">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3l" parent="1" style="text;html=1;fontSize=10;" value="карточка пациента (PII)" vertex="1">
+          <mxGeometry height="20" width="180" x="540" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="journal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4l" parent="1" style="text;html=1;fontSize=10;" value="запись к специалисту (PII)" vertex="1">
+          <mxGeometry height="20" width="180" x="520" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="proc" style="endArrow=block;html=1;fontSize=10;" target="folder">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5l" parent="1" style="text;html=1;fontSize=10;rotation=0;" value="скан документов (PII)" vertex="1">
+          <mxGeometry height="20" width="160" x="520" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
